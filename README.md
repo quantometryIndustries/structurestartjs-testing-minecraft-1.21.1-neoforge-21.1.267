@@ -1,4 +1,4 @@
-StructureStartJS (NeoForge 1.21.1)
+StructureStartJS (NeoForge 21.1.267, Minecraft 1.21.1)
 
 A small NeoForge 1.21.1 bridge mod that lets KubeJS inject structures directly into worldgen (STRUCTURE_STARTS) and check ungenerated terrain and biomes using the world seed.
 This is an early test build (1.0.0) I put together for a KubeJS-driven dynamic worldgen setup. If you spot any mixin issues, edge cases with modded dimensions or custom chunk generators, or cleaner ways to expose this to KubeJS, feel free to open an Issue or PR.

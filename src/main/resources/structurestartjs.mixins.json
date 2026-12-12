@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "com.quantometryindustries.structurestartjs.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "ChunkGeneratorMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

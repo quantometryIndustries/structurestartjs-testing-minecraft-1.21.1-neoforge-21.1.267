@@ -15,9 +15,7 @@ com.quantometryindustries.structurestartjs.WorldgenSampler
 
 • sample(serverLevel, chunkX, chunkZ) returns surfaceY, oceanFloorY, surfaceBiome, and caveBiome (at Y = -40).
 
-• hasBiomeTag(serverLevel, chunkX, chunkZ, y, '#namespace:tag') checks if the sampled biome matches a tag.
-
-com.quantometryindustries.structurestartjs.PendingStructureQueue
+• hasBiomeTag(serverLevel, chunkX, chunkZ, y, '#namespace:tag') checks if the sampled biome matches a tag.com.quantometryindustries.structurestartjs.PendingStructureQueue
 
 • queue(dimId, chunkX, chunkZ, structureId) queues a structure using its default JSON height rules.
 
